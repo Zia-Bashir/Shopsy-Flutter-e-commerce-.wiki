@@ -23,3 +23,7 @@ Welcome to the Shopsy-Flutter-e-commerce APP
 
 ![](https://github.com/Zia-Bashir/Shopsy-Flutter-e-commerce-/blob/main/wiki_images/checkout.jpg)
 
+# Profile Page
+
+![](https://github.com/Zia-Bashir/Shopsy-Flutter-e-commerce-/blob/main/wiki_images/profile.jpg)
+
